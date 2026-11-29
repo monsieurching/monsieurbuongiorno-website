@@ -32,7 +32,7 @@
     else if (url.hostname === 'monsieurbuongiorno.substack.com' && url.pathname.startsWith('/p/')) name = 'journal_article_clicked';
     else if ((url.hostname === 'monsieurbuongiorno.substack.com' && url.pathname === '/subscribe') || a.classList.contains('subscribe-button')) {
       name = 'newsletter_link_clicked'; props.stage = url.hostname === 'monsieurbuongiorno.substack.com' ? 'substack' : 'signup-section';
-    } else if (url.origin === location.origin && /^\/(explore\/(hotels|sunsets|san-francisco)|shopping\/(aloha-shirts|bathroom)|perfumes\/cold-season|drinks\/cold-season|rituals|escapes)\/$/.test(url.pathname)) name = 'article_link_clicked';
+    } else if (url.origin === location.origin && /^\/(explore\/(hotels|sunsets|san-francisco|oahu)|shopping\/(aloha-shirts|bathroom)|perfumes\/cold-season|drinks\/cold-season|rituals|escapes)\/$/.test(url.pathname)) name = 'article_link_clicked';
     else if (location.pathname === '/shopping/bathroom/' && url.origin !== location.origin) name = 'product_link_clicked';
     if (name) posthog.capture(name, props, { transport: 'sendBeacon', send_instantly: true });
   });
