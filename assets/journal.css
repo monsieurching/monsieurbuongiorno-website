@@ -28,3 +28,13 @@
 .story-image,.lead-story .story-image,.shop-card-image,.shelf-pick img,.photo.portrait img{background:#fcf7ed}
 .story-image img,.hotel-card .shop-card-image img,.editor-note>img,.photo-pair img,.escape-photo img,.photo img,.lead img,.tile img{object-fit:contain}
 .journal-footer .art-credit{color:#65655c;font-size:11px;max-width:330px}
+
+/* Letter-by-letter title: a playful echo of the Piccoli Libri covers. */
+.masthead-art .book-wordmark{display:flex;flex-direction:column;align-items:center;gap:0;color:#26334a;font-family:"Libre Caslon Display",Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(44px,6.4vw,75px);line-height:.94;letter-spacing:-.055em;padding:5px 12px 10px}
+.book-wordmark .wordmark-line{display:flex;justify-content:center;gap:.035em;white-space:nowrap}
+.book-wordmark .wordmark-line:first-child{font-size:.78em;margin-bottom:.08em;gap:.055em}
+.book-wordmark .wordmark-letter{display:inline-block;transform:translateY(var(--lift)) rotate(var(--tilt));transform-origin:50% 80%}
+.book-wordmark .wordmark-line:first-child .wordmark-letter:nth-child(3){color:#8b9c87}
+.book-wordmark .wordmark-line:last-child .wordmark-letter:nth-child(2){color:#b6a2c6}
+.book-wordmark .wordmark-line:last-child .wordmark-letter:nth-child(6){color:#c58f82}
+@media(max-width:700px){.masthead-art .book-wordmark{font-size:clamp(38px,10.5vw,62px);padding:5px 0 8px}.masthead-art .masthead-brand{gap:3px}}
