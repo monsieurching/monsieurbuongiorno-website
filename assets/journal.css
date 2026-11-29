@@ -55,3 +55,5 @@
 .bathroom-feature span{padding:24px;font:italic 34px/1.15 var(--serif)}
 .shop-categories{flex-wrap:wrap}.shop-categories a{flex:1 1 140px}
 @media(max-width:650px){.reading-grid{grid-template-columns:1fr;gap:14px}.reading-card h3{font-size:28px;margin-bottom:16px}.journal-reading{padding-top:30px;padding-bottom:30px}.bathroom-feature{grid-template-columns:1fr;gap:0}.bathroom-feature span{font-size:28px}.about-copy{font-size:17px}}
+
+.masthead-edit{display:block;font:italic clamp(28px,4vw,48px)/1.1 "Libre Caslon Display",Georgia,serif;color:var(--ink);margin-top:8px}
