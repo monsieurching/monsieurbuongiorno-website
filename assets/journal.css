@@ -16,10 +16,10 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Supplied wordmark and transparent Monsieur character. The frame trims only empty canvas. */
-.journal-header .masthead-art{background:#243e30;color:#fffefa;padding:14px 20px 17px;margin-top:12px}
+.journal-header .masthead-art{background:transparent;color:var(--ink);padding:14px 20px 17px;margin-top:12px}
 .masthead-art .masthead-brand{display:flex;flex-direction:column;align-items:center;gap:6px}
-.masthead-art .monsieur-mascot{display:block;width:94px;height:101px;object-fit:contain}
+.masthead-art .monsieur-mascot{display:block;width:94px;height:110px;object-fit:cover;object-position:center}
 .masthead-art .wordmark-frame{display:block;position:relative;width:min(100%,490px);aspect-ratio:4748/1080;overflow:hidden}
-.masthead-art .wordmark-frame img{position:absolute;max-width:none;width:105.2864%;height:auto;left:-2.4642%;top:-115.6481%}
-.masthead-art p{color:#fffefa;margin-top:13px}
+.masthead-art .wordmark-frame img{position:absolute;max-width:none;width:105.2864%;height:auto;left:-2.4642%;top:-115.6481%;filter:invert(1);opacity:.87}
+.masthead-art p{color:var(--ink);margin-top:13px}
 @media(max-width:700px){.journal-header .masthead-art{padding:12px 15px 15px}.masthead-art .monsieur-mascot{width:74px;height:80px}.masthead-art .wordmark-frame{max-width:340px}.masthead-art p{font-size:9px;letter-spacing:.015em}}
