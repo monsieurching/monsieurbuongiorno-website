@@ -1,6 +1,6 @@
 # Monsieur Buongiorno website
 
-A static editorial home for Albert Ching. Netlify publishes the repository root automatically when `main` changes.
+A static autobiographical journal and shopping edit for Monsieur Buongiorno. Netlify publishes the repository root automatically when `main` changes.
 
 ## Add a new article
 
@@ -16,4 +16,10 @@ Copy an existing article folder under `perfumes/` or `drinks/`, update its copy 
 
 The newsletter currently links to the existing Substack.
 
-Site analytics use the existing Maison Buongiorno PostHog project. Filter events by `site = monsieurbuongiorno.com` or host. Pageviews and ShopMy outbound clicks are recorded; local preview visits are excluded.
+Site analytics use the existing Maison Buongiorno PostHog project. See [analytics documentation](docs/analytics.md) for the dashboard, event definitions, and verification.
+
+## Design and editorial rules
+
+Follow [the site design system](docs/design-system.md) for the playful masthead, Maison illustrations, typography, shopping layouts, and autobiographical voice. Image generation records are in [the illustration manifest](docs/maison-illustrations.json).
+
+The public [About page](https://monsieurbuongiorno.com/about/) supplies the author and editorial context. Keep visible copy and JSON-LD consistent. Use unique canonical/social metadata and add new pages to `sitemap.xml`.

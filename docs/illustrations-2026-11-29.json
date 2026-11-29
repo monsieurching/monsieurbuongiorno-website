@@ -1,0 +1,24 @@
+[
+  {
+    "asset": "maison-hotel-ett-hem.webp",
+    "prompt": "Use case: illustration-story. Create a landscape 3:2 Maison Buongiorno / Piccoli Libri hotel illustration from the attached Ett Hem interior photograph. Preserve the recognizable room: arched window behind glass shelves, round wooden serving table with candles, colorful geometric rug, soft green-gray cabinetry, warm brass pendants. Simplify to crisp flat vector-like shapes, thin navy outlines, ivory background, sage, blush, muted marigold, sky blue and lavender palette. Minimal children's-book aesthetic, generous space, no painterly texture, no gradients, no lettering, no people. This is a hotel shopping card, the room is the subject.",
+    "reference": "User photo of Ett Hem interior",
+    "generator": "Built-in image_gen",
+    "date": "2026-11-29"
+  },
+  {
+    "asset": "maison-hotel-kanalhuset.webp",
+    "prompt": "Use case: illustration-story. Landscape 3:2 Maison Buongiorno / Piccoli Libri hotel illustration. Transform this official Kanalhuset room photograph into minimalist flat vector children's-book art: retain tall white window bays, blue sofa and low armchair, marigold-brown wing chair, teak desk and coffee table, geometric rug and small plants. Simplify shapes with thin navy outlines, ivory paper and sage, sky blue, blush, lavender, marigold accents. No photo texture, no painterly washes, no lettering, no people, no gradients. Recognizable room arrangement; elegant generous space. Hotel is the subject.",
+    "reference": "https://kanalhusetcph.com/wp-content/uploads/2020/05/Kanalhuset-Dag-2-35-of-64-scaled.jpg",
+    "generator": "Built-in image_gen",
+    "date": "2026-11-29"
+  },
+  {
+    "asset": "maison-bathroom-edit.webp",
+    "prompt": "Landscape 3:2 minimalist Maison Buongiorno / Piccoli Libri children's-book flat vector illustration of a personal bathroom shelf: ivory sink, small arched mirror, sage towel, amber bodywash pump, two little hotel toiletry bottles, cream shaving jar, green aftershave bottle, simple navy razor, luxurious cream jar, lemon myrtle sprig. Restrained sage, sky blue, blush, lavender and marigold, thin navy outlines, generous ivory space. No text, no logos, no people, no photorealism, no gradients or paper texture. Charming quiet domestic still life with crisp simple shapes.",
+    "reference": "Imagined still life, not product packaging",
+    "generator": "Built-in image_gen",
+    "date": "2026-11-29"
+  }
+,{"asset":"maison-san-francisco.webp","prompt":"Landscape 3:2 Maison Buongiorno / Piccoli Libri minimalist flat children's-book illustration. San Francisco neighborhood park at sunset: Monsieur, a Chinese-American dad with short navy hair, clean shaven in Breton striped shirt and dark trousers, walks with a tiny cream shaggy dog Charlie and a larger lean chocolate Labrador Pepita, several other dogs play on grass. Victorian houses and rolling city hills in background, distant tiny cable car on a street. Crisp simplified shapes, thin navy outlines, restrained sage, sky blue, blush, marigold and lavender palette on generous ivory. Minimal faces. No text, logos, photo textures, gradients, or realistic shading. Charming autobiographical park memory.","reference":"Imagined autobiographical park scene","generator":"Built-in image_gen","date":"2026-11-29"}
+]
