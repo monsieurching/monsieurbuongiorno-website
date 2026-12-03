@@ -34,6 +34,12 @@ Water resistance varies by style; choose a specifically waterproof model if that
 
 [Explore Blundstone’s waterproof styles](https://www.blundstone.com/collections/waterproof-boots)
 
+## Wild Bird Society of Japan — For a proper downpour
+
+For a proper downpour, my pick is the Wild Bird Society of Japan’s packable rubber boots. I picked up a pair in Tokyo when it was raining. Lightweight and foldable, they are an easy pair to bring along when the forecast looks decidedly wet.
+
+[Explore the packable rubber boots](https://gds.tokyo/en/collections/bird-watching-boots)
+
 ## For those who miss the rain
 
 P.S. If you are somewhere dry but miss the rain, our fragrance Pioggia evokes April rain in Paris. A little weather of your own.
