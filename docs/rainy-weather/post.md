@@ -38,7 +38,7 @@ Water resistance varies by style; choose a specifically waterproof model if that
 
 For a proper downpour, my pick is the Wild Bird Society of Japan’s packable rubber boots. I picked up a pair in Tokyo when it was raining. Lightweight and foldable, they are an easy pair to bring along when the forecast looks decidedly wet.
 
-[Explore the packable rubber boots](https://gds.tokyo/en/collections/bird-watching-boots)
+[Explore the packable rubber boots](https://go.shopmy.us/p-115542085)
 
 ## For those who miss the rain
 
