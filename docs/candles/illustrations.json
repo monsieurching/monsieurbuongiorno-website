@@ -1,0 +1,14 @@
+{
+  "mode": "built-in image_gen",
+  "hero": {
+    "prompt": "Use case: illustration-story. Create a landscape editorial illustration for Monsieur Buongiorno's personal candle essay. The reference is ONLY the canonical character and flat graphic style; do not copy shower, background or any text. Chinese-American man around forty with compact short navy hair, clean-shaven, tiny calm face, natural adult proportions, navy and cream Breton shirt, at a modest work table contemplating three small unlabeled candle test jars, one lit and two unlit, a small notebook beside them. Quiet humorous patience, head resting on hand as he waits for wax to set. Flat vector-like minimalist children's book shapes, restrained thin navy lines, warm cream background, sage, blush, lavender, sky blue and muted marigold accents. Generous negative space. No text, no branding, no texture, gradients, shadows or photorealism. No exaggerated head or cartoon eyes. An imagined autobiographical vignette, not product packaging.",
+    "reference": "/Users/monsieurbuongiorno/Documents/Claude/Projects/Piccoli Libri/Illustrations/Character References/monsieur-ching-canonical-minimal.png",
+    "original": "docs/candles/candle-making-original.png",
+    "asset": "assets/maison-candle-making.webp"
+  },
+  "stillLife": {
+    "prompt": "Landscape editorial illustration, Maison Buongiorno minimalist flat vector-like children's book aesthetic. A quiet still life on an ivory background: three simple unlabeled candle vessels spaced across a low pale sage shelf, a small library chair and two books evoked beside the first, a mint sprig and small tea cup beside the second, lily-of-the-valley white bells and a tiny lavender Paris rooftop silhouette beside the third. Imagined scent associations, NOT actual brand packaging. Thin restrained navy linework, solid fills only, cream/navy neutrals and sage/blush/sky blue/lavender/marigold accents. Generous white space, no letters or logos, no gradients or realistic texture, no heavy shadows. Sophisticated spare editorial rhythm. All flames clear of objects.",
+    "original": "docs/candles/candle-places-original.png",
+    "asset": "assets/maison-candle-places.webp"
+  }
+}

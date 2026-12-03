@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ernesto",
+    "brand": "Trudon",
+    "name": "Ernesto",
+    "copy": "Leather and tobacco that take me to a cozy, sophisticated library: a leather chair, a good book, and perhaps a cigar if you please. This is where I start with Trudon.",
+    "url": "https://go.shopmy.us/p-115277751"
+  },
+  {
+    "id": "abd-el-kader",
+    "brand": "Trudon",
+    "name": "Abd El Kader",
+    "copy": "The Moroccan mint tea candle. Where Ernesto draws me into a library, this one opens the windows. Bright mint with a little warmth behind it; a candle that simply brightens a room.",
+    "url": "https://go.shopmy.us/p-115277880"
+  },
+  {
+    "id": "muguet",
+    "brand": "Diptyque",
+    "name": "Muguet",
+    "copy": "I love Diptyque’s ability to build a whole impression around a single flower. Muguet is my favorite example: to my nose, one of the loveliest recreations of lily of the valley in candle form. Something so delicate, made present in a room.",
+    "url": "https://go.shopmy.us/p-115277586"
+  },
+  {
+    "id": "paris",
+    "brand": "Diptyque",
+    "name": "Paris",
+    "copy": "My all-time favorite. I find a rosy quality in this elegant chypre composition, which feels very Parisian to me. It is the candle I return to when I want a room to feel a little more dressed.",
+    "url": "https://go.shopmy.us/p-115278558"
+  },
+  {
+    "id": "the-osmanthus",
+    "brand": "Dior",
+    "name": "Thé Osmanthus",
+    "copy": "The delicate impression of Chinese osmanthus tea, translated into a candle. I love that a composition can suggest something so particular: a flower, a cup of tea, a quiet moment.",
+    "url": "https://go.shopmy.us/p-115278123"
+  },
+  {
+    "id": "bois-de-balincourt",
+    "brand": "Maison Louis Marie",
+    "name": "No.04 Bois de Balincourt",
+    "copy": "One of the best-value candles in my opinion. Its sandalwood character gives me that warm, enveloping Santal feeling without the same splurge. A good reminder that a beautiful scent does not have to be the most expensive one on the shelf.",
+    "url": "https://go.shopmy.us/p-115277307"
+  }
+]
