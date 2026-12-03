@@ -18,6 +18,10 @@ The Moroccan mint tea candle. Where Ernesto draws me into a library, this one op
 
 [Explore](https://go.shopmy.us/p-115277880)
 
+### Schumacher — Citrus Garden
+
+A beautiful expression of citrus in a candle. To me, it is summer in Italia: bright, warm and full of life. It can be hard to find, but it belongs on this list.
+
 ### Diptyque — Muguet
 
 I love Diptyque’s ability to build a whole impression around a single flower. Muguet is my favorite example: to my nose, one of the loveliest recreations of lily of the valley in candle form. Something so delicate, made present in a room.

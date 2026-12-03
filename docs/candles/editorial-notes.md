@@ -21,3 +21,5 @@ Verified sources:
 - https://maisonlouismarie.com/products/no-04-bois-de-balincourt-candle
 
 ShopMy URLs created and verified in authenticated My Links UI. Dior links to the multi-scent collection; user must select Thé Osmanthus. Paris links to City Candles availability, not an in-stock SKU. No commission was displayed for Trudon/Diptyque links; no earnings promise made. Dior showed 8%, Maison Louis Marie 15% at creation; rates may change.
+
+User update: Include Schumacher Citrus Garden with the personal summer-in-Italia description. Omit Le Bristol and Kerzon. User reports Le Bristol original is no longer sold and has been replaced by a Trudon collaboration. No verified current Schumacher purchase link; do not substitute an unrelated Schumacher Candles business.

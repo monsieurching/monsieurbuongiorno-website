@@ -1,0 +1,10 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Create a landscape editorial illustration for Monsieur Buongiorno's personal glasses post, aspect ratio 3:2. Reference 1 is a personal photo: use only the oversized tan rounded-square eyeglasses, cheerful raised-open-hands pose, and seated birthday-dinner scene. Reference 2 is the canonical character illustration: match its very simple face and navy hair, not its shower or text. Chinese-American man around forty, clean-shaven, short simple navy hair silhouette, warm light skin, ordinary adult proportions, tiny almond eyes and a restrained happy smile. He wears oversized pale tan frames, a simple sage sweater with a few thin lavender vertical stripes and cream V-neck. Seated at a small round table, hands gently raised in delight; a tiny birthday cake with one candle below, a simple marigold lampshade and lavender curtain hint behind him. Glasses should read clearly as the focus. Maison Buongiorno/Piccoli Libri minimalist flat vector-like children's book editorial art: thin restrained navy linework, flat colors, cream background, sage, lavender, blush, sky blue, muted marigold accents. Generous cream margins, compact scene, absolutely no photographic texture, gradients, shading, detailed fabrics, glossy cartoon eyes, heavy outlines or realistic facial rendering. No text, brands, lettering, watermarks or bottles. The photo supplies gesture and frames; canonical image supplies drawing simplicity. Fully opaque warm cream background.",
+  "asset": "assets/maison-glasses-celebration.webp",
+  "original": "docs/glasses/illustration-original.png",
+  "references": [
+    "User's birthday dinner photo",
+    "Piccoli Libri canonical Monsieur character"
+  ]
+}
